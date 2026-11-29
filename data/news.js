@@ -8,8 +8,8 @@
 window.NEWS = [
   { date: "2026.11", kind: "Paper",   text: "Our paper is accepted in IEEE Robotics and Automation Letters (RA-L).",
                                       ko:   "IEEE Robotics and Automation Letters (RA-L)에 논문이 채택되었습니다." },
-  { date: "2026.07", kind: "Award",   text: "Awarded the Excellence Award at the 2026 Humanoid Challenge.",
-                                      ko:   "2026 Humanoid Challenge에서 우수상을 수상했습니다." },
+  { date: "2026.07", kind: "Award",   text: "Awarded the Excellence Award (Minister of Trade and Industry Award) at the 2026 Humanoid Challenge.",
+                                      ko:   "2026 Humanoid Challenge에서 우수상(산업통상부 장관상)을 수상했습니다." },
   { date: "2026.05", kind: "Paper",   text: "Our paper is accepted in IEEE/ASME International Conference on Advanced Intelligent Mechatronics.",
                                       ko:   "IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM)에 논문이 채택되었습니다." },
   { date: "2026.05", kind: "Paper",   text: "Our papers are accepted in IEEE International Conference on Automation Science and Engineering.",

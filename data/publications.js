@@ -40,6 +40,8 @@ window.PUBLICATIONS = [
   { type: "IJ", id: "IJ_01", year: 2013, title: "Posture Stabilization Strategy for a Trotting Point-foot Quadruped Robot", venue: "Journal of Intelligent & Robotic Systems, 72.3-4", authors: "Jae-Wook Chung, Inho Lee, et al." },
 
   // ---------- Domestic Journals ----------
+  { type: "DJ", id: "DJ_17", year: 2026, title: "공정 모사 작업을 위한 작업·객체 인지 및 모델 기반 제어 통합형 휴머노이드 프레임워크", venue: "Institute of Control, Robotics and Systems, 32(11), 1466-1476", authors: "황찬식, 정찬우, 박준주, 허성준, 안재훈, 이인호" },
+  { type: "DJ", id: "DJ_16", year: 2026, title: "안정적인 행동 생성을 위한 최적화 기반 모방학습", venue: "Institute of Control, Robotics and Systems, 32(11), 1494-1502", authors: "허의찬, 황찬식, 안재훈, 이인호" },
   { type: "DJ", id: "DJ_15", year: 2026, title: "시각장애인 안내를 위한 사족 보행 로봇의 보행 상태를 고려한 고유수용 감각 기반 사용자 외력 추정 기법", venue: "Journal of Korea Robotics Society, 21(2), 224-231", authors: "최영수, 김지윤, 이동영, 박가성, 김민성, 정우성, 이인호" },
   { type: "DJ", id: "DJ_14", year: 2025, title: "모터 동역학 기반 실시간 점성 마찰 추정 및 보상을 통한 보행 로봇의 적응 제어", venue: "Journal of Korea Robotics Society, 20(3), 495-503", authors: "박재형, 안재훈, 류호균, 강호선, 송화영, 김민성, 이인호" },
   { type: "DJ", id: "DJ_13", year: 2025, title: "하이브리드 와이어 구동 매니퓰레이터의 오차 최소화를 위한 설계 및 기구학 분석", venue: "Institute of Control, Robotics and Systems, 31(8), 849-857", authors: "양용훈, 이인호" },

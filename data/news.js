@@ -6,6 +6,8 @@
 //  학회·저널명, 상 이름, 과제명 같은 고유명사는 원문 그대로 두는 것을 권장합니다.
 // ============================================================
 window.NEWS = [
+  { date: "2026.11", kind: "Paper",   text: "Our paper is accepted in IEEE Robotics and Automation Letters (RA-L).",
+                                      ko:   "IEEE Robotics and Automation Letters (RA-L)에 논문이 채택되었습니다." },
   { date: "2026.07", kind: "Award",   text: "Awarded the Excellence Award at the 2026 Humanoid Challenge.",
                                       ko:   "2026 Humanoid Challenge에서 우수상을 수상했습니다." },
   { date: "2026.05", kind: "Paper",   text: "Our paper is accepted in IEEE/ASME International Conference on Advanced Intelligent Mechatronics.",

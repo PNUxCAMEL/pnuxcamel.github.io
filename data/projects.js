@@ -68,7 +68,7 @@ window.PROJECTS = [
     ],
   },
   {
-    status: "ongoing",
+    status: "past",
     title: "Intern Projects: 실전문제연구단",
     image: PIMG + "practical_problem.png?raw=true",
     agency: "부산대학교 실전문제연구단",

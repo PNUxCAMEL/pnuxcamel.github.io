@@ -36,7 +36,7 @@ window.PROFESSOR = {
 
 // degree: "Ph.D. course" | "M.S. course" | "B.S. course"
 window.STUDENTS = [
-  { name: "Jaehoon Ahn",   degree: "Ph.D. course", topics: ["All About Robotics"],                                   email: "dkswogns46@gmail.com",    photo: IMG + "JaehoonAhn.png" + RAW },
+  { name: "Jaehoon An",   degree: "Ph.D. course", topics: ["All About Robotics"],                                   email: "dkswogns46@gmail.com",    photo: IMG + "JaehoonAhn.png" + RAW },
   { name: "Jiyoon Kim",    degree: "Ph.D. course", topics: ["Human Robot Interaction", "Reinforcement Learning"],     email: "wldbs2385@pusan.ac.kr",   photo: IMG + "JiyoonKim.png" + RAW },
   { name: "Yonghun Yang",  degree: "Ph.D. course", topics: ["Mechanical Design", "Tendon-driven Mechanism"],          email: "yyh0227@pusan.ac.kr",     photo: IMG + "YonghunYang.png" + RAW },
   { name: "Dongyoung Lee", degree: "Ph.D. course", topics: ["Mechanical Design", "Soft Robotics", "Composite Material"], email: "ask1814@pusan.ac.kr",  photo: IMG + "DongyoungLee.png" + RAW },
@@ -51,7 +51,6 @@ window.STUDENTS = [
   { name: "Yunji Jang",   degree: "M.S. course",  topics: ["Learning-based Locomotion", "Control and System Identification"], email: "gefeum@pusan.ac.kr", photo: IMG + "YunjiJang.png" + RAW },
   { name: "Yunho Lee",     degree: "M.S. course",  topics: ["Mechanical Design", "Reinforcement Learning"],           email: "dldbsgh8408@naver.com",   photo: IMG + "YunhoLee.jpg" + RAW },
   { name: "Junju Park",    degree: "M.S. course",  topics: ["Dexterous Manipulation", "Reinforcement Learning"],      email: "bjj5218@pusan.ac.kr",     photo: IMG + "JunjuPark.jpg" + RAW },
-  { name: "Jintae Kim",    degree: "M.S. course",  topics: ["Mechanical Design", "Motion Retargeting"],               email: "jintae2001@naver.com",    photo: IMG + "JintaeKim.png" + RAW },
   { name: "Seongjun Heo",  degree: "M.S. course",  topics: ["Imitation Learning", "Manipulation"],                    email: "timetravel1016@gmail.com",photo: IMG + "SeongjunHeo.jpg" + RAW },
   { name: "Sangwon Yi",    degree: "B.S. course",  topics: ["Reinforcement Learning", "Locomotion"],                  email: "yangbanpro@gmail.com",    photo: IMG + "SangwonYi.jpg" + RAW },
   { name: "Minjeong Kang", degree: "B.S. course",  topics: ["Robot Control", "Reinforcement Learning"],               email: "kmjiss34@gmail.com",      photo: IMG + "MinjeongKang.jpg" + RAW },
@@ -62,6 +61,7 @@ window.STUDENTS = [
 
 // 졸업생: photo가 없으면 기본 이미지(PLACEHOLDER)가 쓰입니다. employment는 비워도 됩니다.
 window.ALUMNI = [
+  { name: "Jintae Kim",    degree: "M.S. course",  topics: ["Mechanical Design", "Motion Retargeting"],               email: "jintae2001@naver.com",    photo: IMG + "JintaeKim.png" + RAW },
   { name: "Euichan Heo",     degree: "M.S.",  year: "2026", employment: "Openpath Robotics",                               photo: IMG + "EuichanHeo.png" + RAW },
   { name: "Dongju Kim",      degree: "M.S.",  year: "2026", employment: "Institute for Human & Machine Cognition (IHMC)",  photo: IMG + "DongjuKim.jpg" + RAW },
   { name: "Yeongsu Choi",    degree: "M.S.",  year: "2026", employment: "Openpath Robotics",                               photo: IMG + "YeongsooChoi.png" + RAW },

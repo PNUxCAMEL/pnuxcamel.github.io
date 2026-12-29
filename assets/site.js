@@ -155,7 +155,7 @@
         <img src="${a.photo || PLACEHOLDER}" alt="${esc(a.name)}" loading="lazy">
         <div class="info">
           <p class="name">${esc(a.name)}</p>
-          <p class="degree">${esc(a.degree)}${/Candidate/.test(a.degree) ? "" : " Graduate"}</p>
+          <p class="degree">${esc(a.degree)}${/Candidate|Student/i.test(a.degree) ? "" : " Graduate"}</p>
           <div class="employment">
             ${a.year ? `<span>Graduation Year:</span> ${esc(a.year)}<br>` : ""}
             ${a.employment ? `<span>${/CAMEL/.test(a.employment) ? "Current Position" : "Employment"}:</span> ${esc(a.employment)}` : ""}

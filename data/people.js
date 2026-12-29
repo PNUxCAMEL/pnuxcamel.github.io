@@ -50,7 +50,7 @@ window.STUDENTS = [
   { name: "Chanwoo Jeong", degree: "M.S. course",  topics: ["Imitation Learning", "Manipulation"],                    email: "cksdn57@pusan.ac.kr",     photo: IMG + "ChanwooJeong.png" + RAW },
   { name: "Yunji Jang",    degree: "M.S. course",  topics: ["Learning-based Locomotion", "Control and System Identification"], email: "gefeum@pusan.ac.kr", photo: IMG + "YunjiJang.png" + RAW },
   { name: "Yunho Lee",     degree: "M.S. course",  topics: ["Mechanical Design", "Reinforcement Learning"],           email: "dldbsgh8408@naver.com",   photo: IMG + "YunhoLee.jpg" + RAW },
-  { name: "Junju Park",    degree: "M.S. course",  topics: ["Dexterous Manipulation", "Reinforcement Learning"],      email: "bjj5218@pusan.ac.kr",     photo: IMG + "JunjuPark.png" + RAW },
+  { name: "Junju Park",    degree: "M.S. course",  topics: ["Dexterous Manipulation", "Reinforcement Learning"],      email: "bjj5218@pusan.ac.kr",     photo: IMG + "JunjuPark.jpg" + RAW },
   { name: "Seongjun Heo",  degree: "M.S. course",  topics: ["Imitation Learning", "Manipulation"],                    email: "timetravel1016@gmail.com",photo: IMG + "SeongjunHeo.jpg" + RAW },
   { name: "Minju Kim",     degree: "M.S. course",  topics: ["Imitation Learning"],                                    email: "kimminju575@pusan.ac.kr", photo: IMG + "MinjuKim.png" + RAW },
   { name: "Sangwon Yi",    degree: "B.S. course",  topics: ["Reinforcement Learning", "Locomotion"],                  email: "yangbanpro@gmail.com",    photo: IMG + "SangwonYi.jpg" + RAW },
